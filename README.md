@@ -88,19 +88,6 @@ A Python-based café management application.
 
 ---
 
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Khushi-io19&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khushi-io19&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Khushi-io19&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ### 💜 Beyond Technology
 
 When I'm not coding, you'll probably find me listening to BTS, watching K-dramas, C-dramas or anime, exploring new places, playing games or discovering something creative.
